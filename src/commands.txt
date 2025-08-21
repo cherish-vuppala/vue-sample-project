@@ -1,0 +1,8 @@
+# command to run vue prject
+npm run dev
+
+# command to create vue js project
+# Vite (npm init vite@latest my-vue-app -- --template vue) to create your project. 
+npm create vue@latest (creates Vue 3 project without node modules)
+
+# command to install vue js
